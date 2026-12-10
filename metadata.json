@@ -1,0 +1,6 @@
+{
+  "name": "ประลองปัญญา",
+  "description": "เกมแข่งตอบปัญหาแบบผู้เล่นหลายคนกับเพื่อน เข้าห้องด้วยรหัส 4 หลักได้ทันทีโดยไม่ต้องล็อกอิน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
